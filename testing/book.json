@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Dog",
+    "writer": "Beppie",
+    "inout": "yes"
+  },
+  {
+    "title": "Computer",
+    "writer": "beautyful",
+    "type": "Roman"
+  },
+  {
+    "title": "Computer",
+    "writer": "Lelik",
+    "type": "Roman"
+  }
+]

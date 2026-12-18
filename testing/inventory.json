@@ -1,0 +1,17 @@
+[
+  {
+    "product": "dinky",
+    "sku": 123456,
+    "catagory": "toys"
+  },
+  {
+    "product": "doll",
+    "sku": 9979798,
+    "catagory": "toys"
+  },
+  {
+    "product": "shoe",
+    "sku": 768587578,
+    "catagory": "shoes"
+  }
+]

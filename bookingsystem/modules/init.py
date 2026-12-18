@@ -1,11 +1,11 @@
+'''
+Some personal def
+'''
+import os
 
-
+def clear():
+    os.system("cls" if os.name == "nt" else "clear")
 
 def pause():
-    print("")
-    input("Press Enter to continue .. ")
-    print("")
-
-def is_email_validated(email):
-    ''' Check email if valid '''
-    return '@' in email and '.' in email
+     input("\nPress Enter to continue .. \n")
+    

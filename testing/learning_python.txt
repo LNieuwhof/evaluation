@@ -1,0 +1,4 @@
+I am learning python and have learned the following:
+python i have learned the basics
+python i have learned loops
+python i have sortoff learned oop
